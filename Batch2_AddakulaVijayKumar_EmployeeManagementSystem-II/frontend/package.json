@@ -1,0 +1,12 @@
+{
+  "name": "employee-management-dashboard",
+  "version": "1.0.0",
+  "description": "Frontend-only Employee Management System",
+  "main": "index.html",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

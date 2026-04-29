@@ -1,0 +1,98 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout on prod-db01",
+    "description": "The production database is down. Connection is failing.",
+    "reported_by": "john.doe",
+    "timestamp": "2024-06-10T09:15:00Z",
+    "assigned_team": "infra"
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts from unknown IP",
+    "description": "Multiple unauthorized login attempts detected.",
+    "reported_by": "alice.smith",
+    "timestamp": "2024-06-10T09:45:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service returning NullPointerException",
+    "description": "Failing to checkout. Error code shows an exception.",
+    "reported_by": "bob.jones",
+    "timestamp": "2024-06-10T10:05:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC004",
+    "title": "Network switch offline in DC rack B",
+    "description": "Critical outage on switch 4.",
+    "reported_by": "sysadmin",
+    "timestamp": "2024-06-10T10:20:00Z",
+    "assigned_team": "infra"
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on workstation",
+    "description": "Critical security breach on employee laptop.",
+    "reported_by": "sec-ops",
+    "timestamp": "2024-06-10T10:45:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway timeout \u2014 Stripe API HTTP-503",
+    "description": "503 returned when accessing Stripe.",
+    "reported_by": "finance-team",
+    "timestamp": "2024-06-10T11:00:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC007",
+    "title": "Intermittent packet loss on VLAN 30",
+    "description": "Some packets are dropping.",
+    "reported_by": "sysadmin",
+    "timestamp": "2024-06-10T11:30:00Z",
+    "assigned_team": "infra"
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email reported by 3 employees",
+    "description": "A warning about phishing attempts.",
+    "reported_by": "helpdesk",
+    "timestamp": "2024-06-10T11:50:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow \u2014 P95 latency 4.2s",
+    "description": "Performance is degraded.",
+    "reported_by": "monitoring",
+    "timestamp": "2024-06-10T12:10:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC010",
+    "title": "Scheduled job failed \u2014 non-production env",
+    "description": "Minor exception in cron job.",
+    "reported_by": "dev-ops",
+    "timestamp": "2024-06-10T12:30:00Z",
+    "assigned_team": "backend"
+  },
+  {
+    "id": "INC011",
+    "title": "Minor firewall rule misconfiguration found",
+    "description": "Low severity issue with rules.",
+    "reported_by": "sec-ops",
+    "timestamp": "2024-06-10T13:00:00Z",
+    "assigned_team": "security"
+  },
+  {
+    "id": "INC012",
+    "title": "DNS resolution intermittent on 10.2.0.0/16",
+    "description": "Slow lookup of domains.",
+    "reported_by": "sysadmin",
+    "timestamp": "2024-06-10T13:30:00Z",
+    "assigned_team": "infra"
+  }
+]
